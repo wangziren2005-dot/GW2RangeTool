@@ -1,0 +1,25 @@
+# Build outputs
+dist/
+bin/
+obj/
+*.exe
+*.pdb
+
+# Local-only archive / packaging outputs
+*.zip
+
+# Local test settings
+*.settings.ini
+
+# Game-extracted base templates (not redistributed in this repository)
+templates/
+templates.zip
+
+# Office temporary files
+~$*
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vs/
+*.user

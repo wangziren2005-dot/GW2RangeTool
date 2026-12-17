@@ -1,0 +1,11 @@
+* text=auto
+
+*.cs text
+*.md text
+*.ps1 text
+*.txt text
+*.fbmod binary
+*.pptx binary
+*.png binary
+*.ico binary
+*.zip binary
